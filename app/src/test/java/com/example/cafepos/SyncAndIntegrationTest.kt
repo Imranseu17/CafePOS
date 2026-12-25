@@ -1,13 +1,11 @@
 package com.example.cafepos
 
 import com.example.cafepos.data.remote.FakeApiServiceImpl
-import com.example.cafepos.data.remote.OrderDto
+import com.example.cafepos.data.remote.model.OrderDto
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
-import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.io.IOException
 
 class SyncAndIntegrationTest {
 
